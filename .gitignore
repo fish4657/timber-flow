@@ -1,0 +1,22 @@
+# —— macOS ——
+.DS_Store
+**/.DS_Store
+
+# —— 依赖 & 构建产物（可重装/重建）——
+game/node_modules/
+node_modules/
+game/dist/
+dist/
+
+# —— 逆向原始资料 & 大文件（仅根目录；本机保留，不进公开仓库）——
+/assets/
+/art-pack-doubao/
+/art-pack-doubao.zip
+*.zip
+
+# —— 原版游戏破解笔记（涉及第三方破解细节，公开仓库不放）——
+docs/逆向笔记-*.md
+docs/关卡逆向计划.md
+
+# —— 日志 ——
+*.log

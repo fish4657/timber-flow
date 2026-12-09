@@ -1,0 +1,20 @@
+{
+  "name": "timber-flow",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "伐木工砍树 - Colony Flow 题材改造的休闲逻辑解谜",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^7.0.0"
+  }
+}

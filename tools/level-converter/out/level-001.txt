@@ -1,0 +1,15 @@
+# 伐木工砍树 关卡 txt 格式 v1
+# name: 小树林
+# id: 1
+# rows: 6
+# cols: 6
+# artId: sample_forest
+# entries: 5,0 5,5
+# queue: 1x8 2x7
+# palette: 1=#2e8b57 2=#c0392b 3=#d4a017 4=#8b5a2b 5=#5b7a9d 6=#e8c547
+011100
+111120
+111220
+012220
+002200
+000000

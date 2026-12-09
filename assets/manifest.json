@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "note": "素材清单：美术机照此产出 PNG，传回后由 agent 校验并接入。M2 确定树种后填充。",
+  "species": [],
+  "textures": {},
+  "audio": {}
+}

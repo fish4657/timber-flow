@@ -5,6 +5,7 @@
 | 日期 | 操作者 | 做了什么 |
 |---|---|---|
 | 2026-12-09 | chen / AI | **项目首次入库 git**：整理目录、写 `.gitignore`（排除逆向原始资料/依赖/构建产物）、补 README、加 GitHub Pages 自动部署。 |
+| 2026-12-09 | chen / AI | 开源仓库上线：推送到 github.com/fish4657/timber-flow；Pages 用 gh-pages 分支发布，在线版 https://fish4657.github.io/timber-flow/ 已可玩；加一键部署脚本 tools/deploy-pages.sh。 |
 
 ---
 

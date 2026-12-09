@@ -21,9 +21,16 @@ npm run dev         # 启动开发服务器 → 浏览器打开 http://localhost
 - 打包：`npm run build` → 产物在 `game/dist/`（纯静态，可任意托管）
 
 ## 在线预览（GitHub Pages）
-推送后由 GitHub Actions 自动构建部署，地址形如：
-`https://<你的用户名>.github.io/timber-flow/`
-（`vite.config.ts` 已用 `base: './'`，适配子路径。）
+- 仓库：`https://github.com/fish4657/timber-flow`
+- 在线试玩：**`https://fish4657.github.io/timber-flow/`**
+- 部署方式：把 `game/` 构建产物发布到 `gh-pages` 分支（`vite.config.ts` 用 `base:'./'` 适配子路径）。
+
+### 改了代码后如何更新在线版
+本地 `git push main` 只更新源码；**在线版要重新构建发布**，跑：
+```bash
+bash tools/deploy-pages.sh
+```
+（构建 `game/` → 推到 `gh-pages` 分支 → 30~60 秒后在线版自动更新。）
 
 ## 目录结构（进仓库的部分）
 ```
